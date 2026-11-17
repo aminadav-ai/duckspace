@@ -10,6 +10,7 @@ Microduck Simulator, Microduck, and Microduck RL projects:
 
 This product also distributes open-source community .onnx locomotion policies
 and preview videos released under the Apache License, Version 2.0:
+  - HannesVonEssen/microduck-basketball (https://huggingface.co/HannesVonEssen/microduck-basketball) - Apache-2.0
   - joanfox/microduck-happy-hop (https://huggingface.co/joanfox/microduck-happy-hop) - Apache-2.0
   - Nupr-Haokun/microduck-step-up-head-brake (https://huggingface.co/Nupr-Haokun/microduck-step-up-head-brake) - Apache-2.0
   - RemiFabre/microduck-rough-walk-g (https://huggingface.co/RemiFabre/microduck-rough-walk-g) - Apache-2.0
@@ -26,12 +27,13 @@ You may obtain a copy of the License at:
 
 Summary of modifications by DuckSpace.org:
   - Added 3D Apartment environment (plush carpet, slippers, charging dock,
-    autonomous robot vacuum, articulated ginger cat) in app/src/game/apartment.js.
-  - Added Bilibili-style Video Showcase Start Screen (app/src/ui/TitleMenu.jsx)
-    and DuckSpace.org Skill Store, Multi-Hardware Garage (XL330, Feetech HD-1910,
-    HL-2915, UNO Q, STS3215), 1C-style Floor 2 Configurator, 30s Apartment
-    Crash-Test Benchmark, and in-browser 3D WebM Video Studio.
-  - Removed external Google Font links for Mainland China network compatibility.
+    autonomous robot vacuum, articulated ginger cat, and honest 6-DOF 24 cm
+    rolling basketball with BAM XL330 M6 + 20 ms bus delay).
+  - Added 1-click Hugging Face .ONNX launcher (?hf=<org>/<repo>) supporting
+    both feed-forward MLP and 3-input recurrent LSTM checkpoints at 50 Hz.
+  - Added Movements & Mind showcase, Multi-Hardware Servo Profiles (Dynamixel
+    XL330, Feetech HD-1910, HL-2915, Luwu XGO-Duck UNO Q, STS3215), and
+    GFW-safe local CDN assets for Mainland China compatibility.
 
 DuckSpace.org is an independent community & commercial platform and is not
 endorsed by or officially affiliated with Pollen Robotics.
