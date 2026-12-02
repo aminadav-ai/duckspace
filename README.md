@@ -10,7 +10,6 @@
   <a href="https://duckspace.org"><img src="https://img.shields.io/badge/Launch_3D_Lab-DuckSpace.org-ff7a2f?style=for-the-badge" alt="Launch 3D Lab" /></a>
   <a href="https://duckspace.org/?hf=HannesVonEssen/microduck-basketball"><img src="https://img.shields.io/badge/%F0%9F%8F%80_Basketball_LSTM-1--Click_Demo-00aeec?style=for-the-badge" alt="1-Click Basketball LSTM" /></a>
   <a href="https://duckspace.org/?lang=zh"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88-DuckSpace.org-fb7299?style=for-the-badge" alt="中文版" /></a>
-  <a href="https://duckspace.org/?lang=ru"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-DuckSpace.org-7c3aed?style=for-the-badge" alt="Русский" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-10b981?style=for-the-badge" alt="Apache 2.0" /></a>
 </p>
 
@@ -19,7 +18,6 @@
   <a href="#-中文说明-microduck--open-duck-mini-在线-3d-物理实验室">🇨🇳 中文说明</a> ·
   <a href="#-日本語ガイド-ブラウザで動く-50hz-mujoco-3d-実験室">🇯🇵 日本語</a> ·
   <a href="#-english-1-click-browser-mujoco-lab--onnx-showcase">🌍 English</a> ·
-  <a href="#-на-русском-3d-полигон-mujoco-и-витрина-onnx">🇷🇺 На русском</a> ·
   <a href="#-add-a-1-click-3d-badge-to-your-repo">🏷️ Add 1-Click Badge to Your Repo</a>
 </p>
 
@@ -37,7 +35,7 @@
 * **多款主流硬件舵机配置切换（动作 / Movements）**：内置 **飞特舵机 Feetech HD-1910 (7.4V)**、**飞特金属齿 HL-2915 (12V)**、**Feetech STS3215**、**陆吾智能 Luwu XGO-Duck UNO Q** 以及官方 **Dynamixel XL330-M288** 参数与齿轮回差（Backlash）仿真，在烧录真机前保护塑料齿轮。
 * **真实家庭障碍与自由滚动篮球**：支持 24cm 自由滚动 6-DOF 篮球 (`0.62 kg`, `condim = 6`)、最高 22mm 长毛地毯、拖鞋、移动扫地机器人、充电桩与互动橘猫。
 * **AI 智能大脑（心智 / Mind）**：在线体验防跌落 SLAM 自主巡航、视觉语义探索、逗猫追踪、语音对话口型同步（DuckEcho）与低电量自动回充。
-* **支持社区投稿 `.ONNX` 与「仿真 + 真机实拍」双视频对比**，内置中/英/俄自动互译。
+* **支持社区投稿 `.ONNX` 与「仿真 + 真机实拍」双视频对比**，内置中/英自动互译。
 
 ---
 
@@ -66,19 +64,6 @@
 * **Honest 6-DOF Physics & Mouse Shoves (`Movements`)**: Includes a free-rolling 24 cm size-7 basketball (`0.62 kg`, `condim = 6`, `BAM XL330 M6` actuator physics + `20 ms` bus lag), 22 mm plush rugs, slippers, an autonomous Roomba, and a ginger cat. Click and drag the ball or robot torso live with your mouse (`xfrc_applied` spring-damper) to test push recovery!
 * **Multi-Servo Hardware Garage**: Switch live between **Pollen Dynamixel XL330-M288**, **Feetech HD-1910 / HL-2915**, **Luwu XGO-Duck UNO Q**, and **Feetech STS3215** profiles with gear-backlash simulation.
 * **Autonomous AI Brains & Voice (`Mind`)**: Explore SLAM navigation, pet companion tracking, live beak-synced voice chat (`DuckEcho`), and auto-docking behaviors, or upload your own `.onnx` + real hardware video!
-
----
-
-## 🇷🇺 На русском: 3D-полигон MuJoCo и витрина `.ONNX`
-
-👉 **Открыть витрину и 3D-комнату: [https://duckspace.org/?lang=ru](https://duckspace.org/?lang=ru)**  
-🏀 **Слепой LSTM-баланс на мяче 24 см в 1 клик: [https://duckspace.org/?hf=HannesVonEssen/microduck-basketball&lang=ru](https://duckspace.org/?hf=HannesVonEssen/microduck-basketball&lang=ru)**
-
-**DuckSpace.org** это интерактивная витрина `.ONNX`-навыков (с реальными видео живых сборок) и браузерная 3D-квартира на честной физике **MuJoCo WebAssembly 50 Гц** для робоуток **MicroDuck / Open Duck Mini**.
-
-* **Раздел «Движения» (`Movements`)**: запуск любых `.onnx`-походок и трюков (MLP и рекуррентные **LSTM**, баланс на 6-DOF баскетбольном мяче 24 см, стойка фламинго на одной лапе, ролики, кувырки) с переключением сервоприводов (`XL330`, `Feetech HD-1910 / HL-2915 / STS3215`, `XGO-Duck UNO Q`), высоты ворса ковра и проверкой толчками мыши (`xfrc_applied`).
-* **Раздел «Разум» (`Mind`)**: автономная навигация по комнате, реакция на кота и робот-пылесос, говорящий режим `DuckEcho` с синхронизацией клюва и возврат на зарядную док-станцию.
-* **Прямые 1-клик ссылки `/?hf=org/repo` и загрузка своих моделей**: публикуйте свои `.onnx` и парные видео (3D-симуляция + живой робот).
 
 ---
 
